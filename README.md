@@ -1,0 +1,2 @@
+# Time-Series-Data-Management-C-data-compiler-and-analysis-framework
+Developed a C++ data compiler and analysis framework using linked lists, binary search trees, and graph structures to manage large-scale time series data across multiple countries. Implemented compiler-style command execution (FIND, DELETE, LIMITS, ADJACENT) for efficient querying, achieving optimized performance and scalable data handling.
